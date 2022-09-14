@@ -7,3 +7,6 @@ Andrew Banks: account login and signup to their account fro access to their time
 Calvin Brink: composing and editing of the user's timeline
 Rojai Bishworka: able to send and accept friend request for which the user can have access to that person's timeline
 
+09/14
+2nd meeting
+Main point: finished the SRS Template

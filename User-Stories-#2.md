@@ -1,5 +1,5 @@
 # **User Stories#2**
-**## Risk Factor: Low**
+**### Risk Factor: Low**
 ### Core function of the website: Yes
 ### Name of Feature: Edit and Posting to a user's timeline.
 ### User Story:

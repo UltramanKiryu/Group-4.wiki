@@ -1,16 +1,16 @@
 ## **User Class Diagram**
 | User |
 | --- |
-| #name <br> #username <br> #email <br> #password <br> #friends <br> #timeline |
-| +getName() <br> +setName() <br> +getUsername() <br> +getEmail() <br> +setEmail() <br> #getPass() <br> +changePass() <br> +getFriends() <br> +addFriend() <br> +removeFriend() <br> +createPost() <br> +editPost() <br> +deletePost() |
+| #name : String <br> #username : String <br> #email : String <br> #password : String <br> #friends : User*[] <br> #timeline : Post[] |
+| +getName() : String <br> +setName(String) : void <br> +getUsername() : String <br> +getEmail() : String <br> +setEmail(String) : void <br> #getPass() : void <br> +changePass(String) : void <br> +getFriends() : User*[] <br> +addFriend(User*) : void <br> +removeFriend(User*) : void <br> +createPost(String) <br> +editPost(Post) : void <br> +deletePost(Post) : void |
 
 | Admin(User) |
 | --- |
-| #employeeID |
-| +getID() |
+| #employeeID : String |
+| +getID() : String |
 
 ## **Post Class Diagram**
 | Post |
 | --- |
-| -poster <br> -caption <br> -likes <br> -comments |
-| +getCaption() <br> +setCaption() <br> +addLike() <br> +addComment() |
+| -poster : User* <br> -caption : String <br> -likes : User*[] <br> -comments : Post*[] |
+| +getCaption() : String <br> +setCaption(String) : void <br> +addLike(User*) : void <br> +addComment(Post*) : void |

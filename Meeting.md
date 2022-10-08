@@ -22,7 +22,14 @@ Rojal Bishwokarma: Sequence Diagrams<br />
 Amount of time: 15min<br />
 
 10/03<be/>
-4th meetings<br>
+4th meeting<br>
 Main point: Demo day to see what needed to be add base on what the teacher states is missing from website
 Main issues left to do is the: delete function, edit function, and adding of the first name and the last name of the user as well as their birthday.
-everybody's roles are the same.
+everybody's roles are the same.<br />
+Amount of time: 30min<br />
+
+10/07<be/>
+5th meeting<br>
+Main point: Do one final push to complete all of Sprint 2 before the deadline of midnight.
+Implemented the edit and delete functions, created the sequence diagram, created the .travis.yml file for Travis-CI implementation<br />
+Amount of time: 6hrs

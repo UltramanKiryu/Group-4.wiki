@@ -20,3 +20,9 @@ Calvin Brink: Class diagrams, building the .ymal file for testing<br />
 Colin Klein: Task Breakdown<br />
 Rojal Bishwokarma: Sequence Diagrams<br />
 Amount of time: 15min<br />
+
+10/03<be/>
+4th meetings<br>
+Main point: Demo day to see what needed to be add base on what the teacher states is missing from website
+Main issues left to do is the: delete function, edit function, and adding of the first name and the last name of the user as well as their birthday.
+everybody's roles are the same.

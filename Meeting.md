@@ -21,7 +21,7 @@ Colin Klein: Task Breakdown<br />
 Rojal Bishwokarma: Sequence Diagrams<br />
 Amount of time: 15min<br />
 
-10/03<be/>
+10/03<br/>
 4th meeting<br>
 Main point: Demo day to see what needed to be add base on what the teacher states is missing from website
 Main issues left to do is the: delete function, edit function, and adding of the first name and the last name of the user as well as their birthday.
@@ -33,3 +33,8 @@ Amount of time: 30min<br />
 Main point: Do one final push to complete all of Sprint 2 before the deadline of midnight.
 Implemented the edit and delete functions, created the sequence diagram, created the .travis.yml file for Travis-CI implementation<br />
 Amount of time: 6hrs
+
+10/19<br />
+6th meeting<br />
+Main point: Establish what we need to do in Sprint 3as well as establishes everybody's roles<br />
+Amount of time: 30 mins<br />

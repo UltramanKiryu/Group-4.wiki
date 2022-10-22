@@ -1,7 +1,6 @@
 # User Story #1
 ## Breakdown:
-test
-
+Open webpage and find the interactive login button /br
 # User Story #2
 ## Breakdown:
 

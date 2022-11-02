@@ -38,3 +38,7 @@ Amount of time: 6hrs
 6th meeting<br />
 Main point: Establish what we need to do in Sprint 3as well as establishes everybody's roles<br />
 Amount of time: 30 mins<br />
+
+11/2<br />
+7th meeting<br />
+Main point: to recognize what is missing from the Sprint 3 goals and assign tasks for each member of the team

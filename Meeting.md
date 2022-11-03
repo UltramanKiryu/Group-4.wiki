@@ -42,3 +42,12 @@ Amount of time: 30 mins<br />
 11/2<br />
 7th meeting<br />
 Main point: to recognize what is missing from the Sprint 3 goals and assign tasks for each member of the team
+Task Breakdown:<br />
+- Testing/Test Cases: Rojal<br />
+- Friend Requesting: Andrew<br />
+- Commenting/Sharing: Calvin<br />
+- Test Plan Document: Colin & Logan (everyone when they can)<br />
+- Cloud Deployment (If we have time): Logan<br />
+- Demonstration Video (Once features are complete): Andrew<br />
+- Commit logs and Github communication: Everyone<br />
+Amount of time: 1 hour
